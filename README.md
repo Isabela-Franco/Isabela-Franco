@@ -9,14 +9,15 @@
 ## 🌙 Sobre mim
 
 - 🐍 Programo em Python e C#, e estudo desenvolvimento backend e APIs REST
-- 🗄️ Trabalho com SQL e SQLite nos meus projetos
+- 🗄️ Trabalho com SQL e PostgreSQL nos meus projetos
+- 🚀 Publiquei meu projeto principal online no Render, com banco PostgreSQL no Neon
 - 🤖 Interesse em inteligência artificial e agentes de IA
 - 🎮 Também gosto de criar jogos simples para treinar lógica
 - 📚 Sempre aprendendo novas tecnologias
 
 ## 🚀 Projetos em destaque
 
-- **[Gerenciador de Produtos API](https://github.com/Isabela-Franco/gerenciador-de-produtos-api)** — API REST completa em Python com FastAPI (GET, POST, PUT, DELETE), validação com Pydantic e persistência em SQLite
+- **[Gerenciador de Produtos API](https://github.com/Isabela-Franco/gerenciador-de-produtos-api)** — API REST completa em Python com FastAPI (GET, POST, PUT, DELETE), validação com Pydantic, tratamento de erros (201/404/409), 8 testes automatizados com pytest, banco PostgreSQL no Neon e interface web em HTML/CSS/JavaScript. Publicado no Render: [interface](https://gerenciador-de-produtos-api-1-cis5.onrender.com) · [API](https://gerenciador-de-produtos-api-hm5f.onrender.com)
 - **[IA em Python](https://github.com/Isabela-Franco/ia-python)** — chatbot de terminal com Sentence Transformers e similaridade de cosseno, com memória persistente
 - **[CRUD em C#](https://github.com/Isabela-Franco/crud-produtos-csharp)** — gerenciador de lista em C#/.NET com persistência em JSON
 
@@ -35,7 +36,7 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />
 </div>
