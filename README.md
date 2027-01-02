@@ -19,6 +19,7 @@
 
 - **[Gerenciador de Produtos API](https://github.com/Isabela-Franco/gerenciador-de-produtos-api)** — API REST completa em Python com FastAPI (GET, POST, PUT, DELETE), validação com Pydantic, tratamento de erros (201/404/409), 8 testes automatizados com pytest, banco PostgreSQL no Neon e interface web em HTML/CSS/JavaScript. Publicado no Render: [interface](https://gerenciador-de-produtos-api-1-cis5.onrender.com) · [API](https://gerenciador-de-produtos-api-hm5f.onrender.com)
 - **[Chatbot com Memória Semântica](https://github.com/Isabela-Franco/chatbot-memoria-semantica)** — chatbot de terminal com Sentence Transformers e similaridade de cosseno, com memória persistente
+- **[Assistente de IA](https://github.com/Isabela-Franco/meu-assistente-ia)** — assistente pessoal em Python integrada à API do Google Gemini, com personalidade por instrução de sistema, contexto de conversa, memória persistente em JSON e chave da API em variável de ambiente
 - **[CRUD em C#](https://github.com/Isabela-Franco/crud-produtos-csharp)** — gerenciador de lista em C#/.NET com persistência em JSON
 
 ## 🛠️ Tecnologias
